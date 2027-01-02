@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#4a0f1f">
+<title>Poyabzal Bozor</title>
+<style>html,body{margin:0;height:100%;background:#4a0f1f;overflow:hidden}iframe{border:0;width:100%;height:100%;display:block}</style>
+</head>
+<body>
+<iframe id="s" title="Poyabzal Bozor" allow="clipboard-write"></iframe>
+<script>
+var id = (new URLSearchParams(location.search).get('id') || '').replace(/\D/g, '');
+document.getElementById('s').src = 'https://script.google.com/macros/s/AKfycbxNEiQdp-JXUswxoO6F1Hcc8jUPbsNXb_0_iMulTjxxkUgXzowJR3ZAHD0NrAvAoc5Vgg/exec' + (id ? '?id=' + id : '');
+</script>
+</body>
+</html>
